@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-27T19:40:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="uml-barbearia-final" name="UML Barbearia">
+    <mxGraphModel dx="1900" dy="1180" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1900" pageHeight="1180" math="0" shadow="0" background="#17191d">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="endereco" value="" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;shadow=0;fillColor=#273449;swimlaneFillColor=#17191d;strokeColor=#5b84b4;fontColor=#ffffff;fontStyle=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="50" y="90" width="320" height="270" as="geometry"/>
+        </mxCell>
+        <mxCell id="enderecot" value="&lt;b&gt;Endereco&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="endereco">
+          <mxGeometry x="0" y="0" width="320" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="enderecoa" value="− Id: int&lt;br&gt;− Rua: string&lt;br&gt;− Numero: string&lt;br&gt;− Bairro: string&lt;br&gt;− Cidade: string&lt;br&gt;− Estado: string&lt;br&gt;− CEP: string" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="endereco">
+          <mxGeometry x="0" y="38" width="320" height="133" as="geometry"/>
+        </mxCell>
+        <mxCell id="enderecod" value="" style="line;strokeColor=#5b84b4;" vertex="1" parent="endereco">
+          <mxGeometry x="0" y="171" width="320" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="enderecom" value="+ DadosValidos(): bool&lt;br&gt;+ ObterEnderecoCompleto(): string" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="endereco">
+          <mxGeometry x="0" y="173" width="320" height="97" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbearia" value="" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;shadow=0;fillColor=#273449;swimlaneFillColor=#17191d;strokeColor=#5b84b4;fontColor=#ffffff;fontStyle=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="650" y="70" width="430" height="320" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbeariat" value="&lt;b&gt;Barbearia&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="barbearia">
+          <mxGeometry x="0" y="0" width="430" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbeariaa" value="− Id: int&lt;br&gt;− Nome: string&lt;br&gt;− Endereco: Endereco&lt;br&gt;− Barbeiros: List&amp;lt;Barbeiro&amp;gt;&lt;br&gt;− Servicos: List&amp;lt;Servico&amp;gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="barbearia">
+          <mxGeometry x="0" y="38" width="430" height="99" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbeariad" value="" style="line;strokeColor=#5b84b4;" vertex="1" parent="barbearia">
+          <mxGeometry x="0" y="137" width="430" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbeariam" value="+ DadosValidos(): bool&lt;br&gt;+ AdicionarBarbeiro(Barbeiro): bool&lt;br&gt;+ RemoverBarbeiro(int): bool&lt;br&gt;+ AdicionarServico(Servico): bool&lt;br&gt;+ PossuiBarbeiros(): bool&lt;br&gt;+ PossuiServicos(): bool" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="barbearia">
+          <mxGeometry x="0" y="139" width="430" height="181" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbeiro" value="" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;shadow=0;fillColor=#273449;swimlaneFillColor=#17191d;strokeColor=#5b84b4;fontColor=#ffffff;fontStyle=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="90" width="360" height="230" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbeirot" value="&lt;b&gt;Barbeiro&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="barbeiro">
+          <mxGeometry x="0" y="0" width="360" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbeiroa" value="− Id: int&lt;br&gt;− BarbeariaId: int?&lt;br&gt;− Nome: string&lt;br&gt;− Especialidade: string&lt;br&gt;− Ativo: bool" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="barbeiro">
+          <mxGeometry x="0" y="38" width="360" height="99" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbeirod" value="" style="line;strokeColor=#5b84b4;" vertex="1" parent="barbeiro">
+          <mxGeometry x="0" y="137" width="360" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="barbeirom" value="+ Desativar(): bool&lt;br&gt;+ Reativar(): bool" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="barbeiro">
+          <mxGeometry x="0" y="139" width="360" height="91" as="geometry"/>
+        </mxCell>
+        <mxCell id="cliente" value="" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;shadow=0;fillColor=#273449;swimlaneFillColor=#17191d;strokeColor=#5b84b4;fontColor=#ffffff;fontStyle=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="50" y="720" width="320" height="200" as="geometry"/>
+        </mxCell>
+        <mxCell id="clientet" value="&lt;b&gt;Cliente&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="cliente">
+          <mxGeometry x="0" y="0" width="320" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="clientea" value="− Id: int&lt;br&gt;− Nome: string&lt;br&gt;− Email: string&lt;br&gt;− Telefone: string" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="cliente">
+          <mxGeometry x="0" y="38" width="320" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="cliented" value="" style="line;strokeColor=#5b84b4;" vertex="1" parent="cliente">
+          <mxGeometry x="0" y="120" width="320" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="clientem" value="+ DadosValidos(): bool" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="cliente">
+          <mxGeometry x="0" y="122" width="320" height="78" as="geometry"/>
+        </mxCell>
+        <mxCell id="agendamento" value="" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;shadow=0;fillColor=#273449;swimlaneFillColor=#17191d;strokeColor=#5b84b4;fontColor=#ffffff;fontStyle=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="650" y="700" width="430" height="280" as="geometry"/>
+        </mxCell>
+        <mxCell id="agendamentot" value="&lt;b&gt;Agendamento&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="agendamento">
+          <mxGeometry x="0" y="0" width="430" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="agendamentoa" value="− Id: int&lt;br&gt;− ClienteId: int&lt;br&gt;− BarbeiroId: int&lt;br&gt;− DataHora: DateTime&lt;br&gt;− Status: string&lt;br&gt;− Itens: List&amp;lt;ItemAgendamento&amp;gt;" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="agendamento">
+          <mxGeometry x="0" y="38" width="430" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="agendamentod" value="" style="line;strokeColor=#5b84b4;" vertex="1" parent="agendamento">
+          <mxGeometry x="0" y="154" width="430" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="agendamentom" value="+ Confirmar(): bool&lt;br&gt;+ Cancelar(): bool&lt;br&gt;+ AdicionarServico(Servico): bool&lt;br&gt;+ CalcularTotal(): decimal" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="agendamento">
+          <mxGeometry x="0" y="156" width="430" height="124" as="geometry"/>
+        </mxCell>
+        <mxCell id="servico" value="" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;shadow=0;fillColor=#273449;swimlaneFillColor=#17191d;strokeColor=#5b84b4;fontColor=#ffffff;fontStyle=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="450" width="360" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="servicot" value="&lt;b&gt;Servico&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="servico">
+          <mxGeometry x="0" y="0" width="360" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="servicoa" value="− Id: int&lt;br&gt;− BarbeariaId: int?&lt;br&gt;− Nome: string&lt;br&gt;− Preco: decimal&lt;br&gt;− DuracaoMinutos: int" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="servico">
+          <mxGeometry x="0" y="38" width="360" height="99" as="geometry"/>
+        </mxCell>
+        <mxCell id="servicod" value="" style="line;strokeColor=#5b84b4;" vertex="1" parent="servico">
+          <mxGeometry x="0" y="137" width="360" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="servicom" value="+ DadosValidos(): bool" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="servico">
+          <mxGeometry x="0" y="139" width="360" height="81" as="geometry"/>
+        </mxCell>
+        <mxCell id="item" value="" style="swimlane;html=1;startSize=38;horizontal=1;rounded=0;shadow=0;fillColor=#273449;swimlaneFillColor=#17191d;strokeColor=#5b84b4;fontColor=#ffffff;fontStyle=1;fontSize=16;align=center;verticalAlign=top;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="790" width="360" height="250" as="geometry"/>
+        </mxCell>
+        <mxCell id="itemt" value="&lt;b&gt;ItemAgendamento&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="item">
+          <mxGeometry x="0" y="0" width="360" height="38" as="geometry"/>
+        </mxCell>
+        <mxCell id="itema" value="− Id: int&lt;br&gt;− AgendamentoId: int&lt;br&gt;− ServicoId: int&lt;br&gt;− NomeServico: string&lt;br&gt;− PrecoCobrado: decimal&lt;br&gt;− DuracaoMinutos: int" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="item">
+          <mxGeometry x="0" y="38" width="360" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="itemd" value="" style="line;strokeColor=#5b84b4;" vertex="1" parent="item">
+          <mxGeometry x="0" y="154" width="360" height="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="itemm" value="+ RegistrarServico(Servico): bool&lt;br&gt;+ DadosValidos(): bool" style="text;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=7;whiteSpace=wrap;fontSize=13;fontColor=#f3f4f6;" vertex="1" parent="item">
+          <mxGeometry x="0" y="156" width="360" height="94" as="geometry"/>
+        </mxCell>
+        <mxCell id="r1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeWidth=2;strokeColor=#e5e7eb;html=1;startArrow=diamond;startFill=1;endArrow=none;exitX=0;exitY=0.35;entryX=1;entryY=0.35;" edge="1" parent="1" source="barbearia" target="endereco">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="180"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r1type" value="Composição" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="150" width="100" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r1a" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="620" y="170" width="25" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r1b" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="170" width="25" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeWidth=2;strokeColor=#e5e7eb;html=1;startArrow=diamond;startFill=0;endArrow=none;exitX=1;exitY=0.35;entryX=0;entryY=0.35;" edge="1" parent="1" source="barbearia" target="barbeiro">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="190"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2type" value="Agregação" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="154" width="100" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r2a" value="0..1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1085" y="174" width="45" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r2b" value="0..*" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="174" width="45" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeWidth=2;strokeColor=#e5e7eb;html=1;startArrow=diamond;startFill=1;endArrow=none;exitX=1;exitY=0.90;entryX=0;entryY=0.30;" edge="1" parent="1" source="barbearia" target="servico">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1190" y="350"/>
+              <mxPoint x="1370" y="350"/>
+              <mxPoint x="1370" y="515"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r3type" value="Composição" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="330" width="105" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r3a" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="370" width="25" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r3b" value="0..*" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="475" width="45" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeWidth=2;strokeColor=#e5e7eb;html=1;startArrow=none;endArrow=none;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="cliente" target="agendamento">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="820"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r4type" value="Associação: realiza" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="790" width="140" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r4a" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="380" y="810" width="25" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r4b" value="0..*" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="610" y="810" width="45" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeWidth=2;strokeColor=#e5e7eb;html=1;startArrow=none;endArrow=none;exitX=0;exitY=0.85;entryX=1;entryY=0.15;" edge="1" parent="1" source="barbeiro" target="agendamento">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1390" y="300"/>
+              <mxPoint x="1390" y="650"/>
+              <mxPoint x="1120" y="650"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r5type" value="Associação: atende" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1170" y="620" width="145" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r5a" value="0..*" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1420" y="320" width="45" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r5b" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="665" width="25" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeWidth=2;strokeColor=#e5e7eb;html=1;startArrow=diamond;startFill=1;endArrow=none;exitX=1;exitY=0.62;entryX=0;entryY=0.5;" edge="1" parent="1" source="agendamento" target="item">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1260" y="870"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r6type" value="Composição" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="845" width="100" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r6a" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="850" width="25" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r6b" value="1..*" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="850" width="45" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;strokeWidth=2;strokeColor=#e5e7eb;html=1;startArrow=none;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="item" target="servico">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="730"/>
+              <mxPoint x="1640" y="690"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r7type" value="Associação: serviço contratado" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="700" width="230" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r7a" value="0..*" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1585" y="745" width="45" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="r7b" value="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="1640" y="675" width="25" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="ItemAgendamento registra o serviço e preserva nome, preço e duração contratados. Agendamento não duplica ServicoId." style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fillColor=#17191d;strokeColor=none;fontColor=#e5e7eb;fontSize=12;spacing=2;" vertex="1" parent="1">
+          <mxGeometry x="50" y="1080" width="1760" height="38" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

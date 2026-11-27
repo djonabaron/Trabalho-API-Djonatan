@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Barbearia.Api/Barbearia.Api.csproj" />
+  <Project Path="Barbearia.Application/Barbearia.Application.csproj" />
+  <Project Path="Barbearia.Domain/Barbearia.Domain.csproj" />
+  <Project Path="Barbearia.Infrastructure/Barbearia.Infrastructure.csproj" />
+</Solution>
